@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Files written by the scripts when run from the repo root
+# (the committed examples live in samples/)
+/strip_*.png
+/photo_*.png
+/paisley_strip_blue.png
+/paisley_mockup_blue.png
+/paisley_meta.json
+/tmp_err.png
+/out/
